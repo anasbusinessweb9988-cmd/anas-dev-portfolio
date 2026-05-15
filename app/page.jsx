@@ -22,9 +22,9 @@ export default function Home() {
         </div>
         
         {/* Responsive Heading: Refined weight and tracking */}
-        <h1 className="text-5xl md:text-8xl font-black mb-8 tracking-tighter leading-[1.1] bg-gradient-to-b from-white to-gray-500 bg-clip-text text-transparent">
+        <h1 className="text-5xl md:text-8xl font-black mb-8 tracking-tighter leading-[1.1] bg-linear-to-b from-white to-gray-500 bg-clip-text text-transparent">
           Engineering digital <br className="hidden md:block" /> 
-          <span className="bg-gradient-to-r from-cyan-400 to-blue-600 bg-clip-text">experiences.</span>
+          <span className="bg-linear-to-r from-cyan-400 to-blue-600 bg-clip-text">experiences.</span>
         </h1>
 
         {/* Responsive Text: Better line height and width */}
@@ -53,7 +53,7 @@ export default function Home() {
 
       {/* Modern Footer */}
       <footer className="absolute bottom-8 w-full text-center px-4">
-        <div className="h-px w-full max-w-[200px] bg-gradient-to-r from-transparent via-white/10 to-transparent mx-auto mb-6" />
+        <div className="h-px w-full max-w-[200px] bg-linear-to-r from-transparent via-white/10 to-transparent mx-auto mb-6" />
         <p className="text-gray-600 text-[10px] uppercase tracking-[0.2em]">
           Designed & Built by Anas • 2025 Edition
         </p>

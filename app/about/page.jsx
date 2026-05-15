@@ -4,7 +4,7 @@ export default function AboutPage() {
     <section className="min-h-screen bg-black text-white flex flex-col items-center px-4 md:px-6 py-24 md:py-32">
       
       {/* Responsive Heading */}
-      <h1 className="text-4xl md:text-6xl font-bold mb-10 bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
+      <h1 className="text-4xl md:text-6xl font-bold mb-10 bg-linear-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
         About Me
       </h1>
 

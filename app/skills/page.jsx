@@ -49,7 +49,7 @@ export default function SkillsPage() {
   return (
     <div className="min-h-screen bg-black text-white p-8 pt-24">
       <div className="container mx-auto">
-        <h1 className="text-4xl md:text-5xl font-black mb-12 bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent tracking-tighter">
+        <h1 className="text-4xl md:text-5xl font-black mb-12 bg-linear-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent tracking-tighter">
           Technical Skills & Expertise
         </h1>
 

@@ -18,7 +18,7 @@ export default function ContactPage() {
 
       {/* Header */}
       <div className="text-center max-w-2xl mb-12">
-        <h1 className="text-4xl md:text-6xl font-bold mb-6 bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
+        <h1 className="text-4xl md:text-6xl font-bold mb-6 bg-linear-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
           Get in Touch
         </h1>
         <p className="text-gray-400 text-lg md:text-xl">
